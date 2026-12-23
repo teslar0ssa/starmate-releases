@@ -1,0 +1,38 @@
+# Release history
+
+Versions before 1.0 were for testing and aren't available to download. The newest version is at the top. The middle number goes up for new features, and the last one for fixes.
+
+## 0.13.1 (23 December 2026)
+
+- **A smaller download:** 2.9 MB instead of 5.1.
+- **Long text arrives faster** on a quick connection.
+
+## 0.13.0 (23 December 2026)
+
+![Choosing part of a recording on the timeline](images/trimmer.png)
+
+- **Save a recording as a GIF.** Press `G` while it plays. A timeline shows how much the board was sending, and you move its two ends to choose a part. [More about it](docs/recordings.md#save-a-gif)
+- Starmate has an icon: the sunset from its logo.
+
+## 0.11.0 (23 December 2026)
+
+- **TelnetS is gone.** Use SSH for an encrypted call. A board you saved with TelnetS keeps that setting and can't be called until you choose another type. Starmate never changes it to Telnet by itself, because that would send your password unprotected.
+
+## 0.10.0 (23 December 2026)
+
+- **A welcome screen** the first time you run it. It's also in the help.
+- **A new VGA font**, closer to what a real VGA card shows. The old one had 104 characters slightly wrong.
+- **Fixed:** a change to the settings or the phonebook sometimes wasn't saved while a virus scanner was looking at the file. The same went for downloads and scripts.
+
+## 0.9.0 (23 December 2026)
+
+The first numbered version.
+
+- Telnet, SSH and TelnetS calls, in up to nine tabs
+- A phonebook with encrypted passwords, which can import SyncTERM's
+- Zmodem, Ymodem, Xmodem and Kermit transfers
+- Scrollback with search, logs, recordings and copying
+- Pull-down menus, movable windows and five themes, with Telemate's original colors among them
+- Macros, and scripts in Telemate's language, with an editor and a learn mode
+- Chat mode with spellcheck, and doorway mode
+- Clickable links, and a viewer for ANSI art

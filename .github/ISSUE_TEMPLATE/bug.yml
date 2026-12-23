@@ -1,0 +1,51 @@
+name: Bug report
+description: Something in Starmate doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for telling me. Only bugs, please: feature requests aren't being taken.
+
+        **Everything here is public.** Never include a password.
+  - type: input
+    id: version
+    attributes:
+      label: Starmate's version
+      description: It's on the dial screen, under the logo.
+      placeholder: "0.13.1"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Your system
+      placeholder: Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: What you did, step by step, and what Starmate did then. If it showed a message, please copy it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: board
+    attributes:
+      label: Which board?
+      description: Its address and type (Telnet or SSH), if it only happens there.
+      placeholder: bbs.starbase21.net, Telnet
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Screenshot or recording
+      description: |
+        Only if it helps. Look through it first: screenshots, logs, recordings and GIFs show everything that was on the screen, such as private messages, names and e-mail addresses.
+        To attach a recording, put the .ttyrec file in a .zip.
