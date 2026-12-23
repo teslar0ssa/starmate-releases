@@ -2,6 +2,12 @@
 
 Versions before 1.0 were for testing and aren't available to download. The newest version is at the top. The middle number goes up for new features, and the last one for fixes.
 
+## 1.1.0 (23 December 2026)
+
+- **Screenshots.** `F12` saves the board's 25 rows as a PNG picture. The Options menu lets you choose another key or folder, and add Starmate's bars to the picture. [More about it](docs/screenshots.md)
+
+`F12` no longer goes to the board, except in doorway mode. If a board needs it, choose another key for screenshots. A macro you already have on `F12` still works.
+
 ## 1.0.0 (23 December 2026)
 
 The first release, for Windows, macOS and Linux. All three do the same things.

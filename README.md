@@ -12,7 +12,7 @@ by Vector, SysOp of Starbase 21 BBS - https://www.starbase21.net - telnet://bbs.
 - **Shows them as they were meant to look:** all 25 rows, the IBM PC character set, 16 colors and blinking.
 - **Keeps a phonebook** with your user names and passwords. Saved passwords are always encrypted.
 - **Transfers files** with Zmodem, Ymodem, Xmodem and Kermit.
-- **Remembers what you saw:** scrollback with search, logs, and recordings you can play back or save as a GIF.
+- **Remembers what you saw:** scrollback with search, logs, screenshots, and recordings you can play back or save as a GIF.
 - **Automation:** macros on the function keys, and scripts in Telemate's language, with an editor.
 - **Feels like the old days:** pull-down menus, movable windows, modem lights, simulated modem speeds, and Telemate's original colors if you want them.
 

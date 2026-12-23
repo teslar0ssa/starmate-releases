@@ -13,7 +13,7 @@ body:
     attributes:
       label: Starmate's version
       description: It's on the dial screen, under the logo.
-      placeholder: "1.0.0"
+      placeholder: "1.1.0"
     validations:
       required: true
   - type: input
