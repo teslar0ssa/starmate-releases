@@ -22,19 +22,46 @@ The GIF below was made by Starmate, from a recording:
 
 ## Get it
 
-There's nothing to download yet. Version 1.0 will be the first release, for **Windows** (64-bit), **Linux** and **macOS** together, on the [Releases page](https://github.com/teslar0ssa/starmate-releases/releases).
+Download it from the [Releases page](https://github.com/teslar0ssa/starmate-releases/releases/latest).
 
-On Windows it will be a single file, `Starmate.exe`. There is nothing to install: put it where you like and run it. To remove it, delete it.
+| System | File | Needs |
+|---|---|---|
+| **Windows** | `Starmate.exe` | 64-bit Windows |
+| **macOS** | `Starmate-mac.zip` | A Mac with Apple's own processor (M1 or newer), and macOS 11 or newer |
+| **Linux** | `starmate-linux.tar.gz` | A 64-bit Intel or AMD computer, and glibc 2.38 or newer: Ubuntu 24.04, Debian 13, Fedora 39, or anything newer |
 
-### Windows may warn you
+There is nothing to install. On Windows, put the file where you like and run it. On a Mac, open the zip and move Starmate to your Applications folder. On Linux, unpack it and run `starmate`:
 
-Windows Defender or your browser may be wary of Starmate. The likely reasons are that it isn't signed with a certificate, and that it has encryption libraries built in, for SSH and for your saved passwords. If this keeps being a problem, a signed version may come later.
-
-Each release will list the file's SHA256 checksum, so you can check that your copy is the one published here. Open PowerShell in the folder with your download and run:
-
-```powershell
-Get-FileHash Starmate.exe
+```sh
+tar -xzf starmate-linux.tar.gz
+./starmate/starmate
 ```
+
+To remove it, delete it.
+
+### Your computer may warn you
+
+Starmate isn't signed with a certificate, so your computer can't tell who made it.
+
+**On Windows,** Defender or your browser may be wary of it. The likely reasons are the missing certificate, and the encryption libraries it has built in for SSH and for your saved passwords. If this keeps being a problem, a signed version may come later.
+
+**On a Mac,** macOS doesn't open it the first time. If you trust it, this allows Starmate and nothing else:
+
+1. Open Starmate, and close the warning.
+2. Open **System Settings**, then **Privacy & Security**, and scroll down.
+3. Next to the line about Starmate, click **Open Anyway**, and confirm.
+
+Apple [explains this too](https://support.apple.com/en-us/102445). You may have to do it again after an update.
+
+### Check your download
+
+Each release lists the SHA256 checksum of every file, so you can check that your copy is the one published here. In the folder with your download, run the line for your system:
+
+| System | Command |
+|---|---|
+| Windows, in PowerShell | `Get-FileHash Starmate.exe` |
+| macOS | `shasum -a 256 Starmate-mac.zip` |
+| Linux | `sha256sum starmate-linux.tar.gz` |
 
 If the result is different from the one on the release page, don't run the file.
 
@@ -42,16 +69,19 @@ Please leave your antivirus on. If it blocks or removes a copy with the right ch
 
 ## Start
 
-Run it, pick a board and press `Enter`. To call one that isn't listed, press `M`. `F1` opens the help, which is also [here](docs/README.md).
+Run it, pick a board and press `Enter`. To call one that isn't listed, press `M`. `F1` opens the help, which is also [here](docs/README.md). On a Mac, some keys [have other names](docs/mac.md).
 
 ## Where your files are
 
-| What | Where |
-|---|---|
-| Phonebook, macros, themes, scripts and settings | `%APPDATA%\Starbase 21\Starmate` |
-| Downloads, logs, recordings and saved screens | `Starmate` in your Documents folder |
+Downloads, logs, recordings and saved screens go in a `Starmate` folder in your Documents. Your phonebook, macros, themes, scripts and settings are here:
 
-You can [choose other folders](docs/folders.md) for downloads, logs and scripts. To keep everything in one place, start it with `Starmate.exe --data FOLDER`.
+| System | Folder |
+|---|---|
+| Windows | `%APPDATA%\Starbase 21\Starmate` |
+| macOS | `~/Library/Application Support/Starbase 21/Starmate` |
+| Linux | `~/.local/share/Starbase 21/Starmate` |
+
+You can [choose other folders](docs/folders.md) for downloads, logs and scripts. To keep everything in one place, start it with `--data FOLDER`, as in `Starmate.exe --data FOLDER`.
 
 A new version uses the same files, so you can replace the program and carry on. [CHANGELOG.md](CHANGELOG.md) says what's new.
 

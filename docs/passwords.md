@@ -20,6 +20,10 @@ Your desktop's keyring does what Windows does above, so saving a password asks n
 
 Without a keyring, for example on a computer with no desktop, Starmate asks you to choose a master password before it saves the first one.
 
+### On a Mac
+
+Your Keychain does what Windows does above. It gives Starmate's key only to Starmate, so macOS may ask you once after each update. If you say no, your passwords stay locked until you say yes.
+
 ## Master password
 
 For more protection, choose **Master password** in the Options menu. Starmate then asks for it once each time it runs, when it first needs a saved password. To go without one again, save it empty.

@@ -13,14 +13,14 @@ body:
     attributes:
       label: Starmate's version
       description: It's on the dial screen, under the logo.
-      placeholder: "0.13.1"
+      placeholder: "1.0.0"
     validations:
       required: true
   - type: input
     id: system
     attributes:
       label: Your system
-      placeholder: Windows 11
+      placeholder: Windows 11, macOS 26, or Fedora 43
     validations:
       required: true
   - type: textarea

@@ -2,6 +2,14 @@
 
 Versions before 1.0 were for testing and aren't available to download. The newest version is at the top. The middle number goes up for new features, and the last one for fixes.
 
+## 1.0.0 (23 December 2026)
+
+The first release, for Windows, macOS and Linux. All three do the same things.
+
+- **New: Starmate for the Mac.** The Keychain protects your saved passwords, and the usual Command shortcuts work. [What's different on a Mac](docs/mac.md)
+
+Everything else is described in the [README](README.md) and the [documentation](docs/README.md).
+
 ## 0.13.1 (23 December 2026)
 
 - **A smaller download:** 2.9 MB instead of 5.1.
