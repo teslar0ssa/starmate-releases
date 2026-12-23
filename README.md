@@ -1,10 +1,10 @@
 # Starmate
 
-A terminal for calling bulletin boards (BBSes), in the spirit of the DOS terminal programs and Telemate above all. By Vector, Starbase 21 BBS.
+A terminal for calling bulletin boards (BBSes), in the spirit of DOS terminal programs, most notably Telemate 4.21.
+
+by Vector, SysOp of Starbase 21 BBS - https://www.starbase21.net - telnet://bbs.starbase21.net
 
 ![The dial screen, with the Starmate logo and the phonebook](images/dial.png)
-
-This repository has the finished programs, the documentation and the release history. The source code isn't here.
 
 ## What it does
 
@@ -13,7 +13,7 @@ This repository has the finished programs, the documentation and the release his
 - **Keeps a phonebook** with your user names and passwords. Saved passwords are always encrypted.
 - **Transfers files** with Zmodem, Ymodem, Xmodem and Kermit.
 - **Remembers what you saw:** scrollback with search, logs, and recordings you can play back or save as a GIF.
-- **Does the routine for you:** macros on the function keys, and scripts in Telemate's language, with an editor.
+- **Automation:** macros on the function keys, and scripts in Telemate's language, with an editor.
 - **Feels like the old days:** pull-down menus, movable windows, modem lights, simulated modem speeds, and Telemate's original colors if you want them.
 
 The GIF below was made by Starmate, from a recording:
