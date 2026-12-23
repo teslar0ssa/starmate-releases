@@ -59,7 +59,7 @@ A new version uses the same files, so you can replace the program and carry on. 
 
 Bug reports are welcome. Please [open an issue](https://github.com/teslar0ssa/starmate-releases/issues/new/choose).
 
-Feature requests aren't being taken. Starmate is a personal project, made for the way its author calls boards, and shared in case you like it too.
+This is for bug reports only. Feature requests aren't a priority at this time, and it may be a while before anyone reviews them. Starmate is a personal project, made for the way its author calls boards, and shared in case you like it too.
 
 ## Thanks
 

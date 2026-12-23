@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for telling me. Only bugs, please: feature requests aren't being taken.
+        Thanks for telling me! This form is for bug reports only. Feature requests aren't a priority at this time, and it may be a while before I review them.
 
         **Everything here is public.** Never include a password.
   - type: input
