@@ -21,6 +21,14 @@ The GIF below was made by Starmate, from a recording:
 
 ![Starbase 21's welcome screen drawing itself](images/welcome.gif)
 
+[File transfers](docs/transfers.md) start by themselves when the board sends with Zmodem, and your other tabs stay usable:
+
+![A Zmodem download in progress, with one file done and the second at 45%](images/transfer.png)
+
+The [editor](docs/editor.md) colors your [scripts](docs/scripts.md) and suggests commands as you type:
+
+![The editor with a script that logs on, and a list of commands that start with wait](images/editor.png)
+
 It comes with five [themes](docs/themes.md), and you can make your own. These are Starmate, Telemate, Amber and Green:
 
 ![The welcome window in four themes: purple and pink, Telemate's blue and cyan, amber, and green](images/themes.png)
