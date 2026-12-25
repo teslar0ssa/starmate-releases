@@ -12,13 +12,18 @@ by Vector, SysOp of Starbase 21 BBS - https://www.starbase21.net - telnet://bbs.
 - **Shows them as they were meant to look:** all 25 rows, the IBM PC character set, 16 colors and blinking.
 - **Keeps a phonebook** with your user names and passwords. Saved passwords are always encrypted.
 - **Transfers files** with Zmodem, Ymodem, Xmodem and Kermit.
-- **Remembers what you saw:** scrollback with search, logs, screenshots, and recordings you can play back or save as a GIF.
+- **Remembers what you saw:** scrollback with search, logs, and recordings you can play back.
+- **Makes pictures to share:** [`F12`](docs/screenshots.md) saves the screen as a PNG, and any part of a recording can become a [moving GIF](docs/recordings.md#save-a-gif). Both come in four sizes, from the original 720 by 400 up to 2880 by 1600.
 - **Automation:** macros on the function keys, and scripts in Telemate's language, with an editor.
 - **Feels like the old days:** pull-down menus, movable windows, modem lights, simulated modem speeds, and Telemate's original colors if you want them.
 
 The GIF below was made by Starmate, from a recording:
 
 ![Starbase 21's welcome screen drawing itself](images/welcome.gif)
+
+It comes with five [themes](docs/themes.md), and you can make your own. These are Starmate, Telemate, Amber and Green:
+
+![The welcome window in four themes: purple and pink, Telemate's blue and cyan, amber, and green](images/themes.png)
 
 ## Get it
 
@@ -73,7 +78,7 @@ Run it, pick a board and press `Enter`. To call one that isn't listed, press `M`
 
 ## Where your files are
 
-Downloads, logs, recordings and saved screens go in a `Starmate` folder in your Documents. Your phonebook, macros, themes, scripts and settings are here:
+Downloads, logs, recordings, screenshots and GIFs go in a `Starmate` folder in your Documents. Your phonebook, macros, themes, scripts and settings are here:
 
 | System | Folder |
 |---|---|
@@ -81,7 +86,7 @@ Downloads, logs, recordings and saved screens go in a `Starmate` folder in your 
 | macOS | `~/Library/Application Support/Starbase 21/Starmate` |
 | Linux | `~/.local/share/Starbase 21/Starmate` |
 
-You can [choose other folders](docs/folders.md) for downloads, logs and scripts. To keep everything in one place, start it with `--data FOLDER`, as in `Starmate.exe --data FOLDER`.
+You can [choose other folders](docs/folders.md) for downloads, logs, scripts and screenshots. To keep everything in one place, start it with `--data FOLDER`, as in `Starmate.exe --data FOLDER`.
 
 A new version uses the same files, so you can replace the program and carry on. [CHANGELOG.md](CHANGELOG.md) says what's new.
 
