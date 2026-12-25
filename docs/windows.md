@@ -23,10 +23,12 @@ With the mouse, drag the top edge to move a window and the bottom right corner t
 
 ## The picture
 
+Starmate's own window keeps its shape as you resize it, so the picture always fills it. Where something else sets the shape, such as full screen, there may be empty space at the sides or above and below.
+
 The Options menu has two choices for how the picture fits:
 
 - **Smooth picture:** softer edges when the window isn't an exact multiple of the original size.
-- **Stretch to fill:** uses the whole window, even if that changes the shape of the letters.
+- **Stretch to fill:** uses the whole window, even if that changes the shape of the letters. The window can then have any shape.
 
 ## The clock
 

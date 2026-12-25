@@ -2,6 +2,11 @@
 
 Versions before 1.0 were for testing and aren't available to download. The newest version is at the top. The middle number goes up for new features, and the last one for fixes.
 
+## 1.2.0 (25 December 2026)
+
+- **Larger screenshots and GIFs.** They're now 1440 by 800 pixels, twice as wide and high as before. **Picture size** in the Options menu has four sizes. A larger GIF is also a larger file, so choose **1x** for the old size. [More about it](docs/screenshots.md#the-size)
+- **The window keeps its shape** as you resize it, so there's no empty space around the picture. With **Stretch to fill** on, it can still have any shape.
+
 ## 1.1.0 (23 December 2026)
 
 - **Screenshots.** `F12` saves the board's 25 rows as a PNG picture. The Options menu lets you choose another key or folder, and add Starmate's bars to the picture. [More about it](docs/screenshots.md)

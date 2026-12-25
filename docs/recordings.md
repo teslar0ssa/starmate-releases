@@ -38,7 +38,7 @@ For only a part, move the two ends of the timeline below the screen, with the ke
 
 The GIF plays at the speed of the real call, over and over. Waits longer than 2 seconds are cut to 2. It shows everything on the board's screen, so look for names or messages that you don't want to share.
 
-Up to a minute or so works best. A longer one can become too big to send.
+Up to a minute or so works best. A longer one can become too big to send. **Picture size** in the Options menu makes smaller files, or [larger pictures](screenshots.md).
 
 ## Where recordings are
 

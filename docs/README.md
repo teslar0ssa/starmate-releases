@@ -1,6 +1,6 @@
 # Starmate
 
-A terminal for calling bulletin boards, by Vector of Starbase 21 BBS. These pages are for version 1.1.0. They are in the program too: press `F1`.
+A terminal for calling bulletin boards, by Vector of Starbase 21 BBS. These pages are for version 1.2.0. They are in the program too: press `F1`.
 
 To get started, pick a board in the phonebook and press `Enter`. To call one that isn't listed, press `M`.
 
