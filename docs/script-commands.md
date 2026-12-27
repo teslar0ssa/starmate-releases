@@ -7,7 +7,7 @@ The words after a command are yours to fill in. Where a result comes back, it ne
 | Command | Does |
 |---|---|
 | `put text` | Sends text and Enter. A comma at the end leaves out Enter |
-| `waitfor text, text, seconds` | Waits for one of them. The limit counts for the next ones too, and 0 is no limit |
+| `waitfor text, text, seconds` | Waits for one of them. The limit counts for the next ones too, and 0 is no limit. Up to 128 values fit |
 | `waituntil time` | Waits for a time, like "23:30:00" |
 | `when text, answer` | From now on, answers that text whenever it comes. An empty answer ends that |
 | `whenidle seconds, text` | Sends text when nothing has happened for that long |

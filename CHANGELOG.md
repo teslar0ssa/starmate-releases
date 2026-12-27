@@ -2,6 +2,10 @@
 
 Versions before 1.0 were for testing and aren't available to download. The newest version is at the top. The middle number goes up for new features, and the last one for fixes.
 
+## 1.2.1 (27 December 2026)
+
+- **More old Telemate scripts run.** One `waitfor` can now have up to 128 values. It was 38, and some Tele-Arena scripts have more, so they stopped with "That's too many values".
+
 ## 1.2.0 (25 December 2026)
 
 - **Larger screenshots and GIFs.** They're now 1440 by 800 pixels, twice as wide and high as before. **Picture size** in the Options menu has four sizes. A larger GIF is also a larger file, so choose **1x** for the old size. [More about it](docs/screenshots.md#the-size)
