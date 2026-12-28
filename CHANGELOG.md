@@ -2,6 +2,11 @@
 
 Versions before 1.0 were for testing and aren't available to download. The newest version is at the top. The middle number goes up for new features, and the last one for fixes.
 
+## 1.2.2 (27 December 2026)
+
+- **The Windows program is signed,** by MNEMONIC SYSTEMS, LLC, the company of Starmate's author. Defender wrongly took the unsigned 1.2.1 for a virus.
+- The Licenses page in the help has Starmate's own license too. It's free, and comes without any warranty.
+
 ## 1.2.1 (27 December 2026)
 
 - **More old Telemate scripts run.** One `waitfor` can now have up to 128 values. It was 38, and some Tele-Arena scripts have more, so they stopped with "That's too many values".

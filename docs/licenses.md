@@ -1,6 +1,8 @@
 # Licenses
 
-Starmate is free software under the MIT license. It includes:
+Starmate is free, and comes without any warranty: you use it at your own risk. It's under the MIT license, which is below.
+
+It includes:
 
 - **SDL 3**, by Sam Lantinga and others, under the zlib license. It draws the window and handles the keyboard and mouse. Starmate's copy is changed slightly, to leave out the parts it doesn't use.
 - **libsodium**, copyright 2013-2026 Frank Denis, under the ISC license. It encrypts saved passwords.
@@ -8,6 +10,16 @@ Starmate is free software under the MIT license. It includes:
 - **libssh2**, by Daniel Stenberg, Simon Josefsson and others, under the BSD license. It speaks SSH.
 - **The VGA font**, from FNTCOL16, a collection of DOS fonts by Joseph Gil, by way of the VGABios project. The fonts are in the public domain.
 - **The English dictionary**, copyright 2000-2026 by Kevin Atkinson, from the English Speller Database (SCOWL). Alan Beale contributed much of it. Part of it is from Geoff Kuenning's Ispell. Its home is https://wordlist.aspell.net.
+
+## Starmate's license
+
+Copyright (c) 2026 Vector, Starbase 21 BBS, and MNEMONIC SYSTEMS, LLC
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ## libsodium's license
 

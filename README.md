@@ -54,11 +54,9 @@ To remove it, delete it.
 
 ### Your computer may warn you
 
-Starmate isn't signed with a certificate, so your computer can't tell who made it.
+**On Windows,** Starmate is signed since version 1.2.2, by MNEMONIC SYSTEMS, LLC, the company of its author. To check, right-click the file, and look at **Digital Signatures** in its properties. Windows may still warn you about a new version until enough people have used it. Defender wrongly took the unsigned version 1.2.1 for a virus, so please update if you have it.
 
-**On Windows,** Defender or your browser may be wary of it. The likely reasons are the missing certificate, and the encryption libraries it has built in for SSH and for your saved passwords. If this keeps being a problem, a signed version may come later.
-
-**On a Mac,** macOS doesn't open it the first time. If you trust it, this allows Starmate and nothing else:
+**On a Mac,** Starmate isn't signed, so macOS doesn't open it the first time. If you trust it, this allows Starmate and nothing else:
 
 1. Open Starmate, and close the warning.
 2. Open **System Settings**, then **Privacy & Security**, and scroll down.
@@ -110,4 +108,4 @@ To Tsung Hu of White River Software, [for Telemate](docs/thanks.md).
 
 ## License
 
-Starmate is under the MIT license: see [LICENSE](LICENSE). It includes work by others, and [their licenses](docs/licenses.md) are in the documentation and in the program's help.
+Starmate is under the MIT license: see [LICENSE](LICENSE). It's free, and comes without any warranty: you use it at your own risk. It includes work by others, and [their licenses](docs/licenses.md) are in the documentation and in the program's help.
