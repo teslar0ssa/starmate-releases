@@ -2,6 +2,11 @@
 
 Versions before 1.0 were for testing and aren't available to download. The newest version is at the top. The middle number goes up for new features, and the last one for fixes.
 
+## 1.3.0 (30 December 2026)
+
+- **Pictures from boards.** A board can send real pictures, in the Sixel format, and Starmate shows them right between the text. They scroll with it, and stay in the scrollback, in screenshots and in recordings. GIFs leave them out for now. [More about it](docs/pictures.md)
+- **Fixed:** after switching to another window with `Alt+Tab` and back, a menu was open and took the next letter you typed.
+
 ## 1.2.2 (27 December 2026)
 
 - **The Windows program is signed,** by MNEMONIC SYSTEMS, LLC, the company of Starmate's author. Defender wrongly took the unsigned 1.2.1 for a virus.

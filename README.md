@@ -10,6 +10,7 @@ by Vector, SysOp of Starbase 21 BBS - https://www.starbase21.net - telnet://bbs.
 
 - **Calls Telnet and SSH boards**, up to nine at once, each in its own tab.
 - **Shows them as they were meant to look:** all 25 rows, the IBM PC character set, 16 colors and blinking.
+- **Shows [pictures](docs/pictures.md)** from boards that send them, in the Sixel format.
 - **Keeps a phonebook** with your user names and passwords. Saved passwords are always encrypted.
 - **Transfers files** with Zmodem, Ymodem, Xmodem and Kermit.
 - **Remembers what you saw:** scrollback with search, logs, and recordings you can play back.
